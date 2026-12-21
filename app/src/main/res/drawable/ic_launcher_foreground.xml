@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle mountain horizon inside viewfinder -->
+    <path
+        android:fillColor="#FF523848"
+        android:pathData="M28,68 L45,48 L56,59 L66,44 L80,68 Z" />
+    <!-- Cyan alignment dot -->
+    <path
+        android:fillColor="#FF56F5DC"
+        android:pathData="M54,36 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Crisp camera viewfinder corner brackets -->
+    <path
+        android:fillColor="#FFFFF6EE"
+        android:pathData="M26,28 h14 v4 h-10 v10 h-4 Z M68,28 h14 v14 h-4 v-10 h-10 Z M26,66 h4 v10 h10 v4 h-14 Z M78,66 h4 v14 h-14 v-4 h10 Z" />
+</vector>
